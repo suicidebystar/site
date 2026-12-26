@@ -1,0 +1,21 @@
+{
+  "client_id": "https://suicidebystar.sbs/piper/oauth-client-metadata.json",
+  "application_type": "web",
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "scope": "atproto repo:fm.teal.feed.play?action=create repo:fm.teal.actor.status?action=create&action=update",
+  "response_types": [
+    "code"
+  ],
+  "redirect_uris": [
+    "https://piper.suicidebystar.sbs/callback/atproto"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "ES256",
+  "dpop_bound_access_tokens": true,
+  "jwks_uri": "https://suicidebystar.sbs/piper/jwks.json",
+  "client_name": "Piper Telekinesis",
+  "client_uri": "https://suicidebystar.sbs"
+}
